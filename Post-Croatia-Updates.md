@@ -14,6 +14,8 @@ _23/11/16_
 
 - [ ] Alternate optimisation strategies. e.g. focusing on diagnostic strategies. Slider for changing VS target (0.73)
 
+- [ ] Assumptions around adherence to treatment, leading to minor increases in new infections and AIDS deaths
+
 - [ ] Increasing cost of finding those last HIV-positive individuals. Can we neaten our strategy here?
 
 - [ ] Prevention strategy? Reducing incidence by `x` for `y`?
