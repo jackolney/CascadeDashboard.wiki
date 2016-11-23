@@ -9,7 +9,8 @@ _23/11/16_
     - __Additionally, I have widened the upper and lower bounds around data to `±50%` from `±25%`__
     - Finally, there still exists an issue that _any_ value entered is looked at to assess initial values, even those that are likely wrong, so maybe we could introduce a weighting scheme here too?
 
-- [ ] Re: This [issue](https://github.com/jackolney/CascadeDashboard/issues/4) regarding the normalisation of data during calibration.
+- [x] Re: This [issue](https://github.com/jackolney/CascadeDashboard/issues/4) regarding the normalisation of data during calibration.
+    - __This issue is now closed. I believe I have fixed the issue, it surrounded the normalisation of datasets__
 
 - [ ] Alternate optimisation strategies. e.g. focusing on diagnostic strategies. Slider for changing VS target (0.73)
 
