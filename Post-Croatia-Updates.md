@@ -10,3 +10,11 @@ _23/11/16_
     - Finally, there still exists an issue that _any_ value entered is looked at to assess initial values, even those that are likely wrong, so maybe we could introduce a weighting scheme here too?
 
 - [ ] Re: This [issue](https://github.com/jackolney/CascadeDashboard/issues/4) regarding the normalisation of data during calibration.
+
+- [ ] Alternate optimisation strategies. e.g. focusing on diagnostic strategies. Slider for changing VS target (0.73)
+
+- [ ] Increasing cost of finding those last HIV-positive individuals. Can we neaten our strategy here?
+
+- [ ] Prevention strategy? Reducing incidence by `x` for `y`?
+
+- [ ] `optim()` calibration method? Justified? Alternative is to __PIN__ specific values? (can we do this with JS?)
