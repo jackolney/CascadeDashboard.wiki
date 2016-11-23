@@ -6,3 +6,5 @@ _23/11/16_
 
 - [x] There exists an issue whereby if an initial value is missing in say 2010 for `PLHIV Diagnosed`, the model looks UP to `PLHIV` as the upper bound. However, if a value for `PLHIV Diagnosed` is supplied in 2011, we often find that values picked in 2010 are TOO HIGH to match those in 2011. [This is illustrated in the Nigeria example.](https://github.com/jackolney/WhoCascade/issues/14)
     - __This has now been fixed. When identifying initial values, for a specific indicator, the model looks temporally before vertically to identify an upper bound. Also the lower bound is set to zero, but this is then raised by the `FindSense()` that prevents non-sensical simulations being run.__
+    - __Additionally, I have widened the upper and lower bounds around data to `±50%` from `±25%`__
+    - Finally, there still exists an issue that _any_ value entered is looked at to assess initial values, even those that are likely wrong, so maybe we could introduce a weighting scheme here too?
