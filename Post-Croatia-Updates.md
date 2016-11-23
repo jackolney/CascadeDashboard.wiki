@@ -15,7 +15,9 @@ _23/11/16_
 - [ ] Alternate optimisation strategies. e.g. focusing on diagnostic strategies. Slider for changing VS target (0.73)
     - Follow [HERE](https://github.com/jackolney/CascadeDashboard/issues/5) for updates.
 
-- [ ] Assumptions around adherence to treatment, leading to minor increases in new infections and AIDS deaths
+- [x] Assumptions around adherence to treatment, leading to minor increases in new infections and AIDS deaths
+    - __This has now been rectified. The method of calculating new infections and AIDS deaths has been updated__
+    - __These however are still highly dependent upon adherence and ART dropout rates__
 
 - [ ] Increasing cost of finding those last HIV-positive individuals. Can we neaten our strategy here?
 
