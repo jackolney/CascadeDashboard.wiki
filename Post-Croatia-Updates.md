@@ -8,3 +8,5 @@ _23/11/16_
     - __This has now been fixed. When identifying initial values, for a specific indicator, the model looks temporally before vertically to identify an upper bound. Also the lower bound is set to zero, but this is then raised by the `FindSense()` that prevents non-sensical simulations being run.__
     - __Additionally, I have widened the upper and lower bounds around data to `±50%` from `±25%`__
     - Finally, there still exists an issue that _any_ value entered is looked at to assess initial values, even those that are likely wrong, so maybe we could introduce a weighting scheme here too?
+
+- [ ] Re: This [issue](https://github.com/jackolney/CascadeDashboard/issues/4) regarding the normalisation of data during calibration.
