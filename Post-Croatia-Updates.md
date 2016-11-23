@@ -13,6 +13,7 @@ _23/11/16_
     - __This issue is now closed. I believe I have fixed the issue, it surrounded the normalisation of datasets__
 
 - [ ] Alternate optimisation strategies. e.g. focusing on diagnostic strategies. Slider for changing VS target (0.73)
+    - Follow [HERE](https://github.com/jackolney/CascadeDashboard/issues/5) for updates.
 
 - [ ] Assumptions around adherence to treatment, leading to minor increases in new infections and AIDS deaths
 
