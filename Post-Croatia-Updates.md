@@ -23,6 +23,6 @@ _23/11/16_
 - [ ] Increasing cost of finding those last HIV-positive individuals. Can we neaten our strategy here?
 
 - [ ] Prevention strategy? Reducing incidence by `x` for `y`?
-    - `beta * w` where `w` is some prevention strategy?? 
+    - __`beta * w` where `w` is some prevention strategy??__
 
 - [ ] `optim()` calibration method? Justified? Alternative is to __PIN__ specific values? (can we do this with JS?)
