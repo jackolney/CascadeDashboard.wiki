@@ -19,6 +19,7 @@ _23/11/16_
 - [x] Assumptions around adherence to treatment, leading to minor increases in new infections and AIDS deaths
     - __This has now been rectified. The method of calculating new infections and AIDS deaths has been updated__
     - __These however are still highly dependent upon adherence and ART dropout rates__
+    - __A further attempted fix has been to reduce ART dropout from 0.05 as the max to 0.01__
 
 - [x] Increasing cost of finding those last HIV-positive individuals. Can we neaten our strategy here?
     - __expanded the explanation on cost, in both app and report__
