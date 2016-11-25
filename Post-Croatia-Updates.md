@@ -28,3 +28,4 @@ _23/11/16_
     - __`beta * w` where `w` is some prevention strategy??__
 
 - [ ] `optim()` calibration method? Justified? Alternative is to __PIN__ specific values? (can we do this with JS?)
+    - __Do we really know about values definitely though?__
