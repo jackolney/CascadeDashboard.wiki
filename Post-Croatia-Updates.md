@@ -26,6 +26,8 @@ _23/11/16_
 
 - [ ] Prevention strategy? Reducing incidence by `x` for `y`?
     - __`beta * w` where `w` is some prevention strategy??__
+    - __An intervention that weights `beta` somehow could be included in the optimisation strategy and added to the expand.grid matrix in `GetParaMatrixRun()`__
+    - How would this be costed though? Illustrate output as 'infections averted'
 
 - [ ] `optim()` calibration method? Justified? Alternative is to __PIN__ specific values? (can we do this with JS?)
     - __Do we really know about values definitely though?__
