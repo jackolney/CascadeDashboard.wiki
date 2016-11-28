@@ -1,0 +1,3 @@
+- [ ] __Simulating HIV-negative individuals__
+    - This will allow the model to more accurately capture the increasing difficulty of finding undiagnosed individuals.
+    - However, this will require a significant re-working of the background C model ([cascade](https://github.com/jackolney/cascade))
