@@ -6,7 +6,8 @@
     - We will simulate this by weighting `beta` (transmission probability) by some value between 0 and 1.
     - This will allow us to reduce the number of new infections, thereby simulating prevention efforts that avert infections
     - The model will not be specific as to _what_ these prevention methods entail, as with other interventions, but will demonstrate their impact
-    - This issue is that simulating interventions alters the number of new infections (by changing the distribution of infectiousness of individuals), so if we were to simulate 'prevention' as any other intervention, we can't make a `simModel - baseModel` type comparison because the number of new infections changes with each intervention permutation
+    - This issue is that simulating interventions alters the number of new infections (by changing the distribution of infectiousness of individuals), so if we were to simulate 'prevention' as any other intervention, we can't make a `simModel - baseModel` type comparison because the number of new infections changes with each intervention permutation.
+        - The direct (reducing beta) and in-direct (getting people to ART) effects are mixed, so if the prevention intervention is turned off, then still the model would still report that infections have been averted (but this was an in-direct effect of other interventions)
     - The only solution is to simulate _all_ interventions normally, and then re-run all interventions but this time including a prevention intervention that reduces `beta` by say 25%, then we can illustrate the impact of this strategy, but it means that weighing up prevention vs. testing vs. retention etc. interventions is much harder
 
 - [ ] __Ensuring each "90" target is hit__
