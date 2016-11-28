@@ -8,3 +8,9 @@
     - The model will not be specific as to _what_ these prevention methods entail, as with other interventions, but will demonstrate their impact
     - This issue is that simulating interventions alters the number of new infections (by changing the distribution of infectiousness of individuals), so if we were to simulate 'prevention' as any other intervention, we can't make a `simModel - baseModel` type comparison because the number of new infections changes with each intervention permutation
     - The only solution is to simulate _all_ interventions normally, and then re-run all interventions but this time including a prevention intervention that reduces `beta` by say 25%, then we can illustrate the impact of this strategy, but it means that weighing up prevention vs. testing vs. retention etc. interventions is much harder
+
+- [ ] __Ensuring each "90" target is hit__
+    - Currently users can adjust optimisation targets by adjusting a slider for each "90"
+    - The model simply calculates the resulting `Suppressed / PLHIV` (73% if we are aiming for 90-90-90, 0.9^3) and interpolates strategies for getting to that value
+    - The issue is that there are multiple means of getting 73% viral suppression: e.g. 90-90-90, 73-100-100, 100-100-73, 100-80-91 etc.
+    - The model could be adapted to only select simulations that exactly hit the other targets, instead of simply focusing on the end-goal of these targets... _open to discussion_
