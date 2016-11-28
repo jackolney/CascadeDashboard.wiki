@@ -28,6 +28,7 @@ _23/11/16_
     - __`beta * w` where `w` is some prevention strategy??__
     - __An intervention that weights `beta` somehow could be included in the optimisation strategy and added to the expand.grid matrix in `GetParaMatrixRun()`__
     - How would this be costed though? Illustrate output as 'infections averted'. What about costs for providing PrEP to uninfected individuals? Cost that in a similar fashion to HIV-testing?
+    - See [__HERE__](https://github.com/jackolney/CascadeDashboard/wiki/Longer-Term-Updates) for more details.
 
 - [ ] `optim()` calibration method? Justified? Alternative is to __PIN__ specific values? (can we do this with JS?)
     - __Do we really know about values definitely though?__
