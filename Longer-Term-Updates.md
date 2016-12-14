@@ -16,3 +16,7 @@
     - The model simply calculates the resulting `Suppressed / PLHIV` (73% if we are aiming for 90-90-90, 0.9^3) and interpolates strategies for getting to that value
     - The issue is that there are multiple means of getting 73% viral suppression: e.g. 90-90-90, 73-100-100, 100-100-73, 100-80-91 etc.
     - The model could be adapted to only select simulations that exactly hit the other targets, instead of simply focusing on the end-goal of these targets... _open to discussion_
+
+- [ ] __Decreasing projection interval__
+    - As we edge closer to 2020, the model should be updated to take onboard 2016 estimates of the cascade, and only project 2017 -> 2020
+    - Then 2017, take current cascade estimates and project 2018 -> 2020 etc. etc.
