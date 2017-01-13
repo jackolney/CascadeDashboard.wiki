@@ -41,6 +41,7 @@ _23/11/16_
     - Calibrate to % diagnosed given by PHIA
     - Calibrate to percentage given by DHS too
     - _Conversely, are these values any more/less accurate than the numbers_
+    - Regardless, we need a way of fitting to the PHIA data (numbers _or_ percentage)
 
 - [ ] Compare model output to Spectrum estimates of PLHIV and look at how uncertainty intervals compare
 
