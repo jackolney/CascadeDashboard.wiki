@@ -32,3 +32,21 @@ _23/11/16_
 
 - [ ] `optim()` calibration method? Justified? Alternative is to __PIN__ specific values? (can we do this with JS?)
     - __Do we really know about values definitely though?__
+
+---
+
+### Updates following meeting with Jeff on 13/01/17
+
+- [ ] Structural changes to calibration to look at fitting percentages
+    - Calibrate to % diagnosed given by PHIA
+    - Calibrate to percentage given by DHS too
+    - _Conversely, are these values any more/less accurate than the numbers_
+
+- [ ] Compare model output to Spectrum estimates of PLHIV and look at how uncertainty intervals compare
+
+- [ ] Look at how lowering incidence impacts results
+    - If we reduce `beta` by say 50% (like in the prevention branch), what happens to new infections? Are they still constant?
+    - Look at `transmission rate = # new infections / total PLHIV`
+    - Also, look at value of `beta`
+
+- [ ] Work on draft presentation for CROI
