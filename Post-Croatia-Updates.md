@@ -44,7 +44,7 @@ _23/11/16_
     - Regardless, we need a way of fitting to the PHIA data (numbers _or_ percentage)
     - And then figuring out how to weight the data accordingly
 
-- [ ] Compare model output to Spectrum estimates of PLHIV and look at how uncertainty intervals compare
+- [x] Compare model output to Spectrum estimates of PLHIV and look at how uncertainty intervals compare - [**HERE**](https://github.com/jackolney/CascadeDashboard/issues/6)
 
 - [ ] Look at how lowering incidence impacts results
     - If we reduce `beta` by say 50% (like in the prevention branch), what happens to new infections? Are they still constant?
