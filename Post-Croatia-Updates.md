@@ -51,4 +51,4 @@ _23/11/16_
     - Look at `transmission rate = # new infections / total PLHIV`
     - Also, look at value of `beta`
 
-- [ ] Work on draft presentation for CROI
+- [x] Work on draft presentation for CROI
